@@ -1,0 +1,39 @@
+//to create the file  [touch file name ..]
+$touch index.html  
+
+$ touch style.css text.txt app.js
+
+
+Make the folder dir [mkdir dir name]
+
+$ mkdir src
+
+
+copy file to dir path  [cp file name path/dir]
+
+$ cp app.js style.css text.txt src
+
+
+move to different path [mv]
+we can use the move to rename the file instead of the path we can give new name 
+
+$ mv app.js index.html script.js src
+
+
+To remve the file and dir
+
+$rm file name 
+
+remove empty directory 
+
+$rmdir dir name 
+
+remove dir
+
+$ rm -r src  // -r is the flag to delete recurcelty
+
+
+//Bash cmd to create 10 file or 100 file in single cmd 
+//we cam use the rm cmd to delete the file to 
+for i in (1..10): do touch "app$i.js";done 
+
