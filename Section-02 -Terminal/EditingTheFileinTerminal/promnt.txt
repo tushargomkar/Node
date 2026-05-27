@@ -1,0 +1,8 @@
+i we have 2 var in the Terminal 
+
+1. PS1 
+
+2.PS2
+
+We can echo PS1 or edit echo $PS2=Tushar like that what we want in the string that we
+see in the terminal 

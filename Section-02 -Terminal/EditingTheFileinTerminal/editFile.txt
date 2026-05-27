@@ -1,0 +1,18 @@
+see the file or load the file we use cat command 
+
+cat fileName 
+
+
+//To edit we can use the 
+
+1. nano
+2,vim
+
+i.we can use vim fileName 
+Note : we need to use esc buttom then use shift and : to use the rest of the cmd 
+i.to quit we can use shift + :q and to write :w to do both :wq
+
+i.we can click i to do edit in the file 
+
+if we do not want to save the chnages the we can do fource quit with :q!
+
