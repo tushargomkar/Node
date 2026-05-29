@@ -1,4 +1,7 @@
-console.log('from file b')
-for (i=1;i<1000;i++){
-  console.log(i)
+console.log('from file a')
+for (i=1;i<1000000;i++){
+  if (i%400000==0){
+    console.log(i)
+  }
+  
 }
