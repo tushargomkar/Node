@@ -1,1 +1,17 @@
 ls -l
+
+There are 3 differnt type of the file Permisson 
+ 
+Read    - 4
+
+Write   - 2 
+
+Execute - 1
+
+
+wqe have command to check the type  stat -c "%A %a %n" app.js  to check the file permisson 
+
+-rwxr--r-- 744 app.js
+- rwx       r--   r-- 7 4 4 app.js
+   1         2     3
+   4+2+1     4     4  7 4 4   for file permisson
