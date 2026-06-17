@@ -1,0 +1,44 @@
+Alias: Bash first checks if the command matches any defined aliases.
+
+Functions: Next, it checks if the command matches any defined shell functions.
+
+Built-ins: Then, Bash checks if the command is a built-in shell command (like cd, echo, pwd, etc.).
+
+Hash Table: Bash checks its hash table of previously looked-up executables to quickly locate executables.
+
+Executable Files: Finally, it searches through the directories listed in the PATH environment variable, in the order they appear, to find an executable file matching the command name.
+
+
+when we Run the node or do npm node  
+
+i. if we are doing that from the bash :- it is run through winpty node.ex (which node)
+   whic his the unix env to run the app 
+   See example timer.exe ($ winpty ./timer.exe)
+ii .if we do it in the powershell it will not run the winpty exe 
+
+
+
+Now the question is when we type node.exe or any commd how it is able to run in any of the folder 
+
+Who we can run the cmd in terminal any 
+
+when we type node.exe 
+
+First check 
+alisa --> Function --> Buildit Cmd like cd 
+
+Then it check hash (cache or recently used cmd )
+
+
+$ hash
+hits    command
+   2    /c/Program Files/nodejs/npm
+   1    /usr/bin/which
+   3    /usr/bin/winpty
+   1    /c/Windows/explorer
+
+
+and then it check the PATH var we set in env var 
+
+
+ex we can add the path for the timer.exe in the env path for user and then we can run the timwer globaly in the any folder or temninal
