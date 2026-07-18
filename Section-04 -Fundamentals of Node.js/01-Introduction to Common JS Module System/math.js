@@ -15,6 +15,10 @@ module.exports={
   product
 }
 
-
+//Another way to use it 
 // module.exports.sum=sum;
 // module.exports.product=product
+
+
+
+console.log(module)
