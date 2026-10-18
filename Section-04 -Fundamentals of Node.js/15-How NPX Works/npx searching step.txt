@@ -1,0 +1,8 @@
+what npx does ?
+search for a file and execute it .
+
+Step -1 
+     Searches for package.json in current wqorking directory
+     Searches for name key in the json
+     searches for bin key 
+
