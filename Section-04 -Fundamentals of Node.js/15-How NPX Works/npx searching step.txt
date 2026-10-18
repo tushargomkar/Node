@@ -6,3 +6,16 @@ Step -1
      Searches for name key in the json
      searches for bin key 
 
+step -2 (what if the package.json do not find)
+       search for node_modules/.bin/hello in current working directiry
+       and ex this file 
+
+step -3  check globally if node_modules not found
+      search for hello in global npm module /folder 
+
+
+step -4 after this it check the npm cache  and exceute this file
+
+step  -5  check /search in hello package in npm resigtry downaloads ask if you want
+ 
+    
