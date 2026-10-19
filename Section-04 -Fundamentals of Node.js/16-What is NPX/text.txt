@@ -1,0 +1,9 @@
+instread of the npx or npm we can use it cli to install it 
+
+$ "C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js" i express
+
+added 65 packages in 12s
+
+28 packages are looking for funding
+  run `npm fund` for details
+
