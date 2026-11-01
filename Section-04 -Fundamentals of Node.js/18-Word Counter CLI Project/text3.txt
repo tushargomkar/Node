@@ -1,0 +1,20 @@
+Visual Studio Code (VS Code) is a free, open-source, and highly customizable code editor developed by
+ Microsoft. It is designed to be lightweight, fast, and feature-rich, making it one of the most 
+ popular tools for developers across various programming languages. VS Code supports extensions, 
+ integrates well with version control systems, and includes powerful features such as debugging, 
+ IntelliSense (auto-completion), and syntax highlighting.
+
+One of the reasons developers gravitate toward VS Code is its versatility. Whether you’re building 
+websites, applications, or working on small scripts, VS Code can adapt to nearly any development
+task.
+
+
+Visual Studio Code (VS Code) is a free, open-source, and highly customizable code editor developed by
+ Microsoft. It is designed to be lightweight, fast, and feature-rich, making it one of the most 
+ popular tools for developers across various programming languages. VS Code supports extensions, 
+ integrates well with version control systems, and includes powerful features such as debugging, 
+ IntelliSense (auto-completion), and syntax highlighting.
+
+One of the reasons developers gravitate toward VS Code is its versatility. Whether you’re building 
+websites, applications, or working on small scripts, VS Code can adapt to nearly any development
+task.
