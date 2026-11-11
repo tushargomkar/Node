@@ -1,4 +1,5 @@
-import { unlink,rmdir,rm, writeFile } from 'node:fs/promises'
+import { watch } from 'node:fs'
+import { unlink,rmdir,rm, writeFile, mkdir, stat } from 'node:fs/promises'
 import { cp } from 'node:fs/promises'
 import { copyFile } from 'node:fs/promises'
 import {rename} from 'node:fs/promises'
@@ -31,5 +32,18 @@ import {rename} from 'node:fs/promises'
 
 
 //creating the file
+// writeFile('style.css','')
 
-writeFile('style.css','')
+
+//create directory
+// mkdir('src',{recursive:true})
+
+//use to get the stat for the file
+// const status =await stat('index.js')
+
+// console.log(status)
+
+//monitort the chnaes in the file
+// watch('file.txt',(eventType,fileName)=>{
+//   console.log(eventType,fileName)
+// })
