@@ -31,14 +31,14 @@ const num2= [2,3,5,4]
 
 
  
-function digitToNumber(arr){
-  let result =0 
-  for (i=0;i<arr.length;i++){
-    placeValue=Math.pow(10,i)
-    result=result+ arr[i]*Math.pow(10,i)
-  }
-  return result
-}
+// function digitToNumber(arr){
+//   let result =0 
+//   for (i=0;i<arr.length;i++){
+//     placeValue=Math.pow(10,i)
+//     result=result+ arr[i]*Math.pow(10,i)
+//   }
+//   return result
+// }
 
-console.log(digitToNumber(num1))
-console.log(digitToNumber(num2))
+// console.log(digitToNumber(num1))
+// console.log(digitToNumber(num2))
