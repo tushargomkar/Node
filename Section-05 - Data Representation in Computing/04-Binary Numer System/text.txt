@@ -1,0 +1,8 @@
+Binary Number System
+Understanding Binary Number system is very important as our whole system understands and run on binary number system.
+Binary number system is the combinations of (0,1)
+It is called as Base2 Number system. (Cuz it has 2 to represent)
+In JS, we can represent binary number by using this syntax 0b
+We can do all mathematical operations on binary numbers. (like addition, substraction, multiplication, etc)
+
+const binNum=0b11
