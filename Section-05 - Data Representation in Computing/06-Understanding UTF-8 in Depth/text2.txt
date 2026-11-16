@@ -1,0 +1,14 @@
+©
+
+  -- binary 
+11000010  10101001
+
+xxd (give the UNICODE value)
+xxd -b (give the BINARY content)
+xxd -g 1 makes group of one byte
+
+
+
+अ
+
+11100001  10000100 10000101
