@@ -1,0 +1,36 @@
+abc
+01100001 01100010 01100011 
+
+//for base64 to working we need  24 bits to work  or 3 bytes or multiple of  3byte
+//if three bits are not there then then 64 endocing will add multiple zero to fill remaing bits
+// the 6 bits in zero due to placeholder then it is not A it will equalte to =
+
+
+//base 64 use the 6 bit formate 
+
+011000 010110 001001 100011
+ Y       W      J      j
+
+
+ ab  00000000: 01100001 01100010   
+ 
+ 
+
+011000 010110 001000 000000     // the 6 bits in zero due to placeholder then it is not A it will equalte to =
+
+YWI=
+
+
+
+a    01100001    // the 6 bits in zero due to placeholder then it is not A it will equalte to =
+
+ 011000 010000 000000 000000 
+ YQ==
+
+
+
+ abcd
+
+ 011000 010110 001001 100011 011001 000000 000000 000000
+
+ YWJjZA==
