@@ -32,9 +32,12 @@ readBuffer.on('end', () => {
 
 const charBuff = fs.createReadStream('chars.txt',{highWaterMark:8})
 let readCount =0
-charBuff.on('data',(chunks)=>{
+let bytesRead =0
+const totalBytes = fs.statSync('chars.txt').size
+charBuff.on('data',(chunk)=>{
+  bytesRead += chunk.length
   readCount++;
-  console.log('.....copying',(readCount/100)*100);
+  console.log('[.....copying',(bytesRead/totalBytes)*100,'%]');
 })
 
 charBuff.on('end',()=>{
