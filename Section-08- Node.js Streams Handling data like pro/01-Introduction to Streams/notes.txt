@@ -1,0 +1,27 @@
+Introduction to Streams in Node.js
+1. What is a Stream?
+A Stream in Node.js is a way of handling data piece by piece (in small chunks) instead of loading the entire data into memory at once.
+
+A stream works like a pipeline through which data continuously flows from one place to another.
+
+Streams are especially useful when working with large amounts of data.
+
+Common Use Cases
+Reading and writing large files.
+Handling audio and video data.
+Uploading and downloading files.
+Transferring data over networks.
+Processing real-time input/output data.
+Handling large logs and data files.
+2. Why Do We Need Streams?
+Imagine reading a large 5 GB video file using fs.readFile().
+
+The entire file needs to be loaded into memory before the callback receives the data.
+
+If multiple users download large files simultaneously, memory consumption can increase significantly.
+
+For example:
+
+One user downloading a 5 GB file may require approximately 5 GB of file-buffer memory.
+Ten users downloading the same file could require approximately 50 GB of file-buffer memory.
+This can cause high memory consumption and potentially crash the application.
